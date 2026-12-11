@@ -96,10 +96,17 @@ agent 开工前会先查本机装没装；缺了会**先问用户**是否安装�
 
 ## 怎么用
 
-1. 克隆本仓库
-2. 安装Skill或直接引用该skill.md
-3. 引用该技能skill，对agent发送你需要制作什么视频，有初版文案就发送引用文案发送，没有就会进入讨论文案制作；问题讨论完成即可让agent执行。
-4. agent 会先查配套 skill，然后问素材文件夹地址等必问项，再按阶段推进。
+1. 克隆本仓库。
+2. 把本目录放进**你所用的 agent 的 skill 目录**——各家不一样，例如：
+   - WorkBuddy `~/.workbuddy/skills/`
+   - Claude Code `~/.claude/skills/`
+   - Codex `~/.agents/skills/`（部分版本 `~/.codex/skills/`）
+   - Cursor `~/.cursor/skills/`
+   - TRAE `~/.trae/skills/`
+   - Gemini CLI `~/.gemini/skills/`
+   - 也可以直接引用 `SKILL.md` 不安装
+3. 引用该技能，对 agent 说要做什么视频；有初版文案就发过去，没有就进入文案讨论。
+4. agent 会**先判断宿主 agent 是哪个、扫它的 skill 目录**查配套 skill 是否已装（缺了先问你），再问素材文件夹地址等必问项，然后按阶段推进。
 
 ---
 
